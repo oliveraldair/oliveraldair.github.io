@@ -1,0 +1,1409 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-image: url("Trabajos para portafolio/Fondo portafolio.jpg");
+}
+
+nav{
+    width: 1200px;
+    height: 90px;
+    padding: 10px;
+    background-color: blueviolet;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: none;
+}
+
+.logo1{
+    height: 130px;
+    list-style: none;
+    padding: 5px 0px;
+    display: flex;
+    justify-content: left;
+}
+
+.fondoboton{
+    height: 12%;
+    background-color:blueviolet;
+    padding: 0px;
+    margin: 18px 0px 10px 30%;
+    border-radius: 50px;
+    justify-content: right;
+}
+
+.menu{
+    background: none;
+    padding: 0px;
+    margin: 0px;
+    width: auto;
+    text-align: right;
+    align-content: center;
+    display:flex;
+    
+}
+
+.menu li{
+    background: none;
+    display:inline-block;
+    
+}
+
+.botonNav{
+    list-style: none;
+    margin: 0 20px;
+    display: flex;
+    justify-content: left;
+}
+
+.titlopage{
+    position: absolute;
+    right: auto;
+    top: 290px;
+}
+
+.titulofondo {
+    Color: white;
+    font-size: 100px;
+}
+
+.redessocialestitulo{
+    display:flex;
+    list-style: none;
+    position: absolute;
+    right: auto;
+    top: 425px;
+}
+
+.logonav{
+    
+    padding: 0px 5px;
+    
+}
+
+main{
+    width: 1200px;
+    margin: auto;
+    background:linear-gradient(#F55BB5 0%, #815BF5 45%, #815BF5 75%, #F55B5B 100%);
+}
+
+header{
+    
+    width: 1200px;
+    height: auto;
+    background: none;
+    padding: 30px 115px;
+    list-style: none;
+}
+
+.contenedor1, .contenedor2{
+    
+    display: inline-flex;
+    padding: 25px 0px;
+    
+}
+
+.infoperfil{
+    
+    margin: 10px auto 0 0;
+    
+}
+
+.fotoperfil{
+    
+    margin: 0px 80px 0px 125px;
+}
+
+
+
+.info2{
+    
+    width: 500px;
+    margin: 0px 85px 0 0;
+}
+
+.info3{
+    display: inline-block;
+    margin: 0px;
+}
+
+.listaexp{
+    
+    list-style: circle;
+    color: white;
+    
+}
+
+.app{
+    display:flex;
+
+}
+
+hr{
+    width: 250px;
+    height: 10px;
+    margin: 20px 15px;
+    background-color: red;
+    border-radius: 20px;
+    border-color: none;
+}
+
+.illustrator{
+    
+    background-color: orange;
+    width: 250px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 1.5s ease-in-out forwards;
+}
+
+.photoshop{
+    
+    background-color: cornflowerblue;
+    width: 225px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2s ease-in-out forwards;
+}
+
+.after{
+    
+    background-color: deeppink;
+    width: 175px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2.5s ease-in-out forwards;
+}
+
+.Dreamweaver{
+    
+    background-color: black;
+    width: 150px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3s ease-in-out forwards;
+}
+
+.Figma{
+    
+    background-color: pink;
+    width: 150px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3.5s ease-in-out forwards;
+}
+
+@keyframes loading {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.proyectos{
+    
+    width: 1200px;
+    height: auto;
+    background: none;
+    padding: 30px 115px;
+    list-style: none;
+    
+}
+
+.programación{
+    
+    width: 1200px;
+    height: auto;
+    background: none;
+    padding: 30px 115px;
+    list-style: none;
+    
+}
+
+.redes{
+    
+    width: 1200px;
+    height: auto;
+    background: none;
+    padding: 30px 115px;
+    list-style: none;
+    
+}
+
+.Titulos{
+    
+    margin: 0px 100px;
+    
+}
+
+.subtitulos{
+    
+    margin: 0px;
+    padding: 0px 50px;
+    
+}
+
+.imagen, .texto {
+    
+    display: inline-flex;
+    
+}
+
+/*Programacion*/
+
+.imgproyecto3{
+    
+    margin: 0px 60px 60px 0px;
+    
+}
+
+.infoproyecto2{
+    
+    margin: 60px 120px 60px 0px;
+    text-align: justify;
+}
+
+/*Ilustracion*/
+
+.imgproyecto1{
+    
+    margin: 0px 60px 60px 0px;
+    
+}
+
+.imgproyecto2{
+    
+    margin: 0px 0px 0px 60px;
+    
+}
+
+.infoproyecto{
+    
+    margin: 60px 60px 60px 0px;
+    text-align: justify;
+}
+
+.infocontactos{
+    
+    padding: 70px 0px;
+    
+}
+
+.contactostexto{
+    
+    display: inline-flex;
+    align-content: center;
+    margin: 10px 12%;
+     
+}
+
+.text{
+    
+    margin: auto 0px;
+    font-size: 30px;
+    
+}
+
+.logocontacto{
+    
+    padding: 0px 150px 0px 0px;
+    
+}
+
+footer{
+    width: 1200px;
+    height: 150px;
+    padding: 40px 40px;
+    background-color: blueviolet;
+    background-size: cover;
+    list-style: none;
+    display: flex;
+}
+
+.nombre{
+    width: 250px;
+    color: white;
+    margin: 0 550px 0 50px;
+    font-size: 23px;
+    text-align: left;
+}
+
+.logonav{
+    display: flex;
+    justify-content: right;
+    padding: 15px 17px;
+}
+    
+h1{
+    font-family: "Vend Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 65px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1px;
+    color: white;
+    text-align: center;
+}
+
+h2{
+    font-family: "Vend Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 45px;
+    font-weight: 200;
+    font-style: normal;
+    letter-spacing: 1px;
+    color: white;
+    text-align: center;
+}
+
+p{
+    font-family: "Bree Serif", serif;
+    font-weight: 400;
+    font-size: 17px;
+    font-style: normal;
+    font-optical-sizing: auto;
+    color: white;
+    margin: 15px 0px;
+    text-align: justify;
+}
+
+a{/*Para los botones*/
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+    line-height: 25px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: white;
+    background: #B25BF5;
+    padding: 5px 15px;
+    margin: 0px 0px;
+    border: none;
+    border-radius: 15px;
+}
+
+a:hover{
+    
+    background: none;
+    color: white;
+}
+
+li{
+    
+    font-family: "Vend Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1px;
+    color: black;
+    text-align: center;
+    
+}
+
+@media only screen and (min-width:0px) and (max-width:767px){
+    
+body{
+    
+    margin: 0;
+    
+}
+
+nav{
+    width: 100%;
+    height: 90px;
+    padding: 10px;
+
+}
+
+.logo1{
+    height: 130px;
+    padding: 5px 0px;
+   
+}
+
+.fondoboton{
+    
+    height: 12%;
+    padding: 0px;
+    margin: 18px 0px 10px 1%;
+    border-radius: 50px;
+    
+}
+
+.menu{
+    
+    padding: 0px;
+    margin: 0px;
+    
+}
+
+.botonNav{
+    
+    margin: 0 2%;
+    
+}
+
+.titlopage{
+    position: absolute;
+    right: auto;
+    top: 290px;
+}
+
+.titulofondo {
+    
+    font-size: 100px;
+}
+
+.redessocialestitulo{
+    
+    position: absolute;
+    right: auto;
+    top: 425px;
+}
+
+.logonav{
+    
+    padding: 0px 1%;
+    
+}
+    
+main{
+    width: 100%;
+    margin: auto;
+    background:linear-gradient(#F55BB5 0%, #815BF5 45%, #815BF5 75%, #F55B5B 100%);
+}
+
+header{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 10%;
+    
+}
+
+.contenedor1, .contenedor2{
+    
+    width: 100%;
+    padding: 25px 0px;
+    flex-direction: column;
+    align-content: center;
+    
+    
+}
+
+.infoperfil{
+    
+    margin: 10px auto 0 0;
+    
+}
+
+.fotoperfil{
+    
+    margin: 0px 100% 0px 20%;
+}
+
+
+
+.info2{
+    
+    width: 500px;
+    margin: 0px 85px 0 0;
+    align-content: center;
+}
+
+.info3{
+    
+    margin: 0px;
+}
+
+hr{
+    width: 250px;
+    height: 10px;
+    margin: 20px 15px;
+    border-radius: 20px;
+}
+
+.illustrator{
+    
+    width: 250px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 1.5s ease-in-out forwards;
+}
+
+.photoshop{
+    
+    width: 225px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2s ease-in-out forwards;
+}
+
+.dreamweaver{
+    
+    width: 175px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2.5s ease-in-out forwards;
+}
+
+.figma{
+    
+    width: 150px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3s ease-in-out forwards;
+}
+
+.xd{
+    
+    width: 50px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3.5s ease-in-out forwards;
+}
+
+.proyectos{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 1%;
+    display: block;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.contenedor3, .imagen, .texto{
+       
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.programación{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 1%;
+    
+}
+
+.redes{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 1%;
+    
+}
+
+.Titulos{
+    
+    margin: 0px 100px;
+    
+}
+
+.subtitulos{
+    
+    margin: 0px;
+    padding: 0px 50px;
+    
+}
+
+/*Programacion*/
+
+.imgproyecto3{
+    
+    margin: 0px 10% 60px 0px;
+    
+}
+
+.infoproyecto2{
+    
+    margin: 60px 120px 60px 0px;
+}
+
+/*Ilustracion*/
+
+.imgproyecto1{
+    
+    margin: 0px 10% 60px 0px;
+    
+}
+
+.imgproyecto2{
+    
+    margin: 0px 0px 0px 10%;
+    
+}
+
+.infoproyecto{
+    
+    margin: 60px 15% 60px;
+    
+}
+
+.infocontactos{
+    
+    padding: 70px 0px;
+    
+}
+
+.contactostexto{
+    
+    margin: 10px 5%;
+     
+}
+
+.text{
+    
+    margin: auto 0px;
+    font-size: 30px;
+    
+}
+
+.logocontacto{
+    
+    padding: 0px 150px 0px 0px;
+    
+}
+
+footer{
+    width: 100%;
+    height: 150px;
+    padding: 40px 40px;
+    
+}
+
+.nombre{
+    
+    width: 100%;
+    margin: 0 9% 0 25px;
+    font-size: 23px;
+    
+}
+
+.logonav{
+    
+    padding: 15px 17px;
+}
+    
+h1{
+
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+}
+
+h2{
+    
+    font-size: 45px;
+    font-weight: 200;
+    letter-spacing: 1px;
+    
+}
+
+p{
+   
+    font-weight: 400;
+    font-size: 17px;
+    margin: 15px 0px;
+
+}
+
+a{/*Para los botones*/
+    
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 25px;
+    letter-spacing: 2px;
+    color: white;
+    background: #B25BF5;
+    padding: 5px 15px;
+    margin: 0px 0px;
+    border-radius: 15px;
+}
+
+li{
+    
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+}
+    
+}
+
+@media only screen and (min-width:768px) and (max-width:1023px){
+    
+body{
+    
+    margin: 0;
+    
+}
+
+nav{
+    width: 100%;
+    height: 90px;
+    padding: 10px;
+
+}
+
+.logo1{
+    height: 130px;
+    padding: 5px 0px;
+   
+}
+
+.fondoboton{
+    
+    height: 12%;
+    padding: 0px;
+    margin: 18px 0px 10px 1%;
+    border-radius: 50px;
+    
+}
+
+.menu{
+    
+    padding: 0px;
+    margin: 0px;
+    
+}
+
+.botonNav{
+    
+    margin: 0 20px;
+    
+}
+
+.titlopage{
+    position: absolute;
+    right: auto;
+    top: 290px;
+}
+
+.titulofondo {
+    
+    font-size: 100px;
+}
+
+.redessocialestitulo{
+    
+    position: absolute;
+    right: auto;
+    top: 425px;
+}
+
+.logonav{
+    
+    padding: 0px 5px;
+    
+}
+    
+main{
+    width: 100%;
+    margin: auto;
+    background:linear-gradient(#F55BB5 0%, #815BF5 45%, #815BF5 75%, #F55B5B 100%);
+}
+
+header{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 10%;
+    
+}
+
+.contenedor1, .contenedor2{
+    
+    width: 100%;
+    padding: 25px 0px;
+    
+}
+
+.infoperfil{
+    
+    margin: 10px auto 0 0;
+    
+}
+
+.fotoperfil{
+    
+    margin: 0px 100% 0px 20%;
+}
+
+
+
+.info2{
+    
+    width: 500px;
+    margin: 0px 85px 0 0;
+}
+
+.info3{
+    
+    margin: 0px;
+}
+
+hr{
+    width: 250px;
+    height: 10px;
+    margin: 20px 15px;
+    border-radius: 20px;
+}
+
+.illustrator{
+    
+    width: 250px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 1.5s ease-in-out forwards;
+}
+
+.photoshop{
+    
+    width: 225px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2s ease-in-out forwards;
+}
+
+.dreamweaver{
+    
+    width: 175px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2.5s ease-in-out forwards;
+}
+
+.figma{
+    
+    width: 150px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3s ease-in-out forwards;
+}
+
+.xd{
+    
+    width: 50px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3.5s ease-in-out forwards;
+}
+
+.proyectos{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 1%;
+    display: block;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.contenedor3, .imagen, .texto{
+       
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.programación{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 1%;
+    
+}
+
+.redes{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 7%;
+    
+}
+
+.Titulos{
+    
+    margin: 0px 100px;
+    
+}
+
+.subtitulos{
+    
+    margin: 0px;
+    padding: 0px 50px;
+    
+}
+
+/*Programacion*/
+
+.imgproyecto3{
+    
+    margin: 0px 10% 60px 0px;
+    
+}
+
+.infoproyecto2{
+    
+    margin: 60px 120px 60px 0px;
+}
+
+/*Ilustracion*/
+
+.imgproyecto1{
+    
+    margin: 0px 10% 60px 0px;
+    
+}
+
+.imgproyecto2{
+    
+    margin: 0px 0px 0px 10%;
+    
+}
+
+.infoproyecto{
+    
+    margin: 60px 15% 60px;
+    
+}
+
+.infocontactos{
+    
+    padding: 70px 0px;
+    
+}
+
+.contactostexto{
+    
+    margin: 10px 12%;
+     
+}
+
+.text{
+    
+    margin: auto 0px;
+    font-size: 30px;
+    
+}
+
+.logocontacto{
+    
+    padding: 0px 150px 0px 0px;
+    
+}
+
+footer{
+    width: 100%;
+    height: 150px;
+    padding: 40px 40px;
+    
+}
+
+.nombre{
+    
+    width: 100%;
+    margin: 0 26% 0 50px;
+    font-size: 23px;
+    
+}
+
+.logonav{
+    
+    padding: 15px 17px;
+}
+    
+h1{
+
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+}
+
+h2{
+    
+    font-size: 45px;
+    font-weight: 200;
+    letter-spacing: 1px;
+    
+}
+
+p{
+   
+    font-weight: 400;
+    font-size: 17px;
+    margin: 15px 0px;
+
+}
+
+a{/*Para los botones*/
+    
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 25px;
+    letter-spacing: 2px;
+    color: white;
+    background: #B25BF5;
+    padding: 5px 15px;
+    margin: 0px 0px;
+    border-radius: 15px;
+}
+
+li{
+    
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+}
+    
+}
+
+@media only screen and (min-width:1024px) and (max-width:1199px){
+
+body{
+    
+    margin: 0;
+    
+}
+
+nav{
+    width: 100%;
+    height: 90px;
+    padding: 10px;
+
+}
+
+.logo1{
+    height: 130px;
+    padding: 5px 0px;
+   
+}
+
+.fondoboton{
+    
+    height: 12%;
+    padding: 0px;
+    margin: 18px 0px 10px 25%;
+    border-radius: 50px;
+    
+}
+
+.menu{
+    
+    padding: 0px;
+    margin: 0px;
+    
+}
+
+.botonNav{
+    
+    margin: 0 20px;
+    
+}
+
+.titlopage{
+    position: absolute;
+    right: auto;
+    top: 290px;
+}
+
+.titulofondo {
+    
+    font-size: 100px;
+}
+
+.redessocialestitulo{
+    
+    position: absolute;
+    right: auto;
+    top: 425px;
+}
+
+.logonav{
+    
+    padding: 0px 5px;
+    
+}  
+    
+main{
+    width: 100%;
+    margin: auto;
+    background:linear-gradient(#F55BB5 0%, #815BF5 45%, #815BF5 75%, #F55B5B 100%);
+}
+
+header{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 115px;
+    
+}
+
+.contenedor1, .contenedor2{
+    
+    width: 100%;
+    padding: 25px 0px;
+    
+}
+
+.infoperfil{
+    
+    margin: 10px auto 0 0;
+    
+}
+
+.fotoperfil{
+    
+    margin: 0px 100% 0px 125px;
+}
+
+
+
+.info2{
+    
+    width: 500px;
+    margin: 0px 85px 0 0;
+}
+
+.info3{
+    
+    margin: 0px;
+}
+
+hr{
+    width: 250px;
+    height: 10px;
+    margin: 20px 15px;
+    border-radius: 20px;
+}
+
+.illustrator{
+    
+    width: 250px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 1.5s ease-in-out forwards;
+}
+
+.photoshop{
+    
+    width: 225px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2s ease-in-out forwards;
+}
+
+.dreamweaver{
+    
+    width: 175px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 2.5s ease-in-out forwards;
+}
+
+.figma{
+    
+    width: 150px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3s ease-in-out forwards;
+}
+
+.xd{
+    
+    width: 50px;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: loading 3.5s ease-in-out forwards;
+}
+
+.proyectos{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 5.5%;
+    
+}
+
+.programación{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 7%;
+    
+}
+
+.redes{
+    
+    width: 100%;
+    height: auto;
+    padding: 30px 7%;
+    
+}
+
+.Titulos{
+    
+    margin: 0px 100px;
+    
+}
+
+.subtitulos{
+    
+    margin: 0px;
+    padding: 0px 50px;
+    
+}
+
+/*Programacion*/
+
+.imgproyecto3{
+    
+    margin: 0px 10% 60px 0px;
+    
+}
+
+.infoproyecto2{
+    
+    margin: 60px 120px 60px 0px;
+}
+
+/*Ilustracion*/
+
+.imgproyecto1{
+    
+    margin: 0px 10% 60px 0px;
+    
+}
+
+.imgproyecto2{
+    
+    margin: 0px 0px 0px 10%;
+    
+}
+
+.infoproyecto{
+    
+    margin: 60px 5% 60px 0px;
+    
+}
+
+.infocontactos{
+    
+    padding: 70px 0px;
+    
+}
+
+.contactostexto{
+    
+    margin: 10px 12%;
+     
+}
+
+.text{
+    
+    margin: auto 0px;
+    font-size: 30px;
+    
+}
+
+.logocontacto{
+    
+    padding: 0px 150px 0px 0px;
+    
+}
+
+
+
+footer{
+    width: 100%;
+    height: 150px;
+    padding: 40px 40px;
+    
+}
+
+.nombre{
+    
+    width: 100%;
+    margin: 0 46% 0 50px;
+    font-size: 23px;
+    
+}
+
+.logonav{
+    
+    padding: 15px 17px;
+}
+    
+h1{
+
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+}
+
+h2{
+    
+    font-size: 45px;
+    font-weight: 200;
+    letter-spacing: 1px;
+    
+}
+
+p{
+   
+    font-weight: 400;
+    font-size: 17px;
+    margin: 15px 0px;
+
+}
+
+a{/*Para los botones*/
+    
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 25px;
+    letter-spacing: 2px;
+    color: white;
+    background: #B25BF5;
+    padding: 5px 15px;
+    margin: 0px 0px;
+    border-radius: 15px;
+}
+
+li{
+    
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+}
+}
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
